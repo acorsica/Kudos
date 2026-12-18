@@ -37,6 +37,8 @@ Né un jour de Noël 1965 à Nîmes, Jean Hugues Noël Robert a toujours navigu�
 
 Programmeur depuis l'âge de 14 ans, il a traversé près d'un demi-siècle d'évolution informatique, depuis les premiers micro-ordinateurs jusqu'à l'émergence de l'intelligence artificielle générative. Cette immersion précoce et prolongée dans les langages formels lui a donné une perspective unique sur les systèmes de représentation et d'échange d'information, qu'il a progressivement appliquée à l'analyse des systèmes économiques.
 
+Au début des années 1980, il expérimente le semi-graphisme sur son Commodore VIC-20, puis en LSE au lycée Montaury de Nîmes. En exploitant les motifs de caractères sur un écran textuel de 80 colonnes et 25 lignes, il trace des courbes sur une grille logique de 160 × 75 points — une possibilité que son professeur lui disait impossible. Ce souvenir, recueilli le 18 décembre 2026, est détaillé dans la [note-source biographique VIC-20 et LSE](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/biographie/premiers_programmes_vic20_lse_2026-12-18.md).
+
 Sa carrière en programmation l'a amené à concevoir des architectures de systèmes complexes où la question de la circulation de l'information et de la valeur s'est toujours posée comme un défi fondamental. Cette expérience technique nourrit aujourd'hui sa réflexion sur les Kudos comme système alternatif de circulation de la reconnaissance.
 
 ## Perform SA et Odisei : de la gestion des réseaux à la téléphonie sur Internet
